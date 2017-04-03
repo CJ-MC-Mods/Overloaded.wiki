@@ -13,9 +13,9 @@ Compressing furnaces or other machines, doing a stack of the item at a time, or 
 
 Botania:
 
- *Creative pool: Making a Terra shatterer SS-rank requires stupid amounts of mana. if you can afford this item, you can make more at ease. Use this as proof and a crafting mat of Creative pool. Consider Gaia ingot blocks [new crafting item] an SS shatterer, and possibly something like compressed pools to craft.
+*Creative pool: Making a Terra shatterer SS-rank requires stupid amounts of mana. if you can afford this item, you can make more at ease. Use this as proof and a crafting mat of Creative pool. Consider Gaia ingot blocks [new crafting item] an SS shatterer, and possibly something like compressed pools to craft.
 
-  *Creative Mana Tablet: Consider compressing tablets with reduced eff' until the value eventually underflows and is stabilized with [expensive item here]
+*Creative Mana Tablet: Consider compressing tablets with reduced eff' until the value eventually underflows and is stabilized with [expensive item here]
 
 Infinite power gen/storage:
 
