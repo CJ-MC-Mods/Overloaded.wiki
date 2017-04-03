@@ -6,3 +6,7 @@ milk compressed cows with compressed buckets combine with compressed wheat and s
 Will need compressed farming: can only be moved with compressed liquids and needs compressed dirt to grow on- tilled with compressed hoes.
 
 "Galactus posed no threat to a previous universe because he ate an octuple compressed cake."
+
+Compressed arrows penetrate blocks, 3x compressed breaks 3 blocks, or stops at equiv lvl block.
+
+Compressed tnt. beware your world may hurt. consider disabling block drops on higher tiers.
