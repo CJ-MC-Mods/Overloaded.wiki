@@ -13,12 +13,18 @@ Compressing furnaces or other machines, doing a stack of the item at a time, or 
 
 Botania:
 
-*Creative pool: Making a Terra shatterer SS-rank requires stupid amounts of mana. if you can afford this item, you can make more at ease. Use this as proof and a crafting mat of Creative pool. Consider Gaia ingot blocks [new crafting item] an SS shatterer, and possibly something like compressed pools to craft.
+Creative pool: Making a Terra shatterer SS-rank requires stupid amounts of mana. if you can afford this item, you can make more at ease. Use this as proof and a crafting mat of Creative pool. Consider Gaia ingot blocks [new crafting item] an SS shatterer, and possibly something like compressed pools to craft.
 
-*Creative Mana Tablet: Consider compressing tablets with reduced eff' until the value eventually underflows and is stabilized with [expensive item here]
+Creative Mana Tablet: Consider compressing tablets with reduced eff' until the value eventually underflows and is stabilized with [expensive item here]
 
 Infinite power gen/storage:
 
    We all love the Draconic Evo t8 power storage, but it can be painful for some people running shaders, resource packs and toaster graphics cards. consider compressing draconium and awakened variants +the stabs for a single block compressed t8 [core, 4 3x comp drac, 4 2xcomp awakened, gives compressed core, combine with 4 comp stabs for the final t8]
 
    Need ideas for infinite gen, but if you can hit [insane power threshold] in storage blocks, they can be crafted for creative storage of that block. Need to consider input/output rate of specific mod. some max at 10k, 250 or 500k rf/t some in the millions.
+
+AE2:
+
+-Energy Cell: Consider compressed glass and high tier compression repeating dense cell recipe + 2-5 tril rf
+-Storage Cell: save you from storage bussing millions of cobble, need to consider a logical recipe.
+-Consider variants for refined relocation as well
