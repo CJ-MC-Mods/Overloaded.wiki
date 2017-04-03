@@ -23,8 +23,11 @@ Infinite power gen/storage:
 
    Need ideas for infinite gen, but if you can hit [insane power threshold] in storage blocks, they can be crafted for creative storage of that block. Need to consider input/output rate of specific mod. some max at 10k, 250 or 500k rf/t some in the millions.
 
+  Alternatively, place in world 9x9 octuple cobble and feed power at high threshold for extended period of time to trigger a nuclear fusion reaction. if the power drops while initializing, BOOM. Consider a containment cage for the miniature sun/plasma to protect players nearby. Maybe need to feed one octuple cobble every hour or 2 to keep the reaction running.
+
 AE2:
 
 -Energy Cell: Consider compressed glass and high tier compression repeating dense cell recipe + 2-5 tril rf
 -Storage Cell: save you from storage bussing millions of cobble, need to consider a logical recipe.
 -Consider variants for refined relocation as well
+
