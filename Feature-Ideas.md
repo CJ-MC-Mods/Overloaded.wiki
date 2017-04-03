@@ -2,6 +2,8 @@ This page will contain feature ideas
 
 We do want to avoid the "diamond expense syndrome" many mods use, and try to make things seem logical for the final craft.
 
+Decide hardness scaling, and do we need special tools to harvest high tier compression.
+
 Creative Block crafting: Once you can produce this much, why kill the server with dozens of ticking blocks?
 Note: Must maintain the balance of this logic. If providing creative liquids, must put a lock on the device so it cannot be set to other liquids. Likely will make our own block.
 
