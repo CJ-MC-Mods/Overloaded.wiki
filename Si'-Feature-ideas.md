@@ -13,6 +13,6 @@ Compressed TNT.  Blast radius equal to base tnt * compression level, let's not g
 
 compressed potions: brewed in a compressed brewer obviously using compressed glass bottles, compressed water and compressed ingredients obviously.
 
-Star Construction: 9x9x9 of compressed materials collapses under its own weight to form a star with secondary properties based upon materials involved.  Used as an rf source?  Various potion effects just being near it?  Shielding using compressed blocks?  Solar panels can get power from it?
+Star Construction: 9x9x9 of compressed materials collapses under its own weight to form a star with secondary properties based upon materials involved.  Used as an rf source?  Various potion effects just being near it?  Shielding using compressed blocks?  Solar panels can get power from it?  Gravity?
 
 Compressed tools: Able to mine compressed blocks of relative hardness.  Mine areas bigger on lesser levels of compression.  So an 8x compressed stone pick will mine an 8x compressed cobblestone, but not an 8x compressed diamond ore.  A 2x compressed diamond pick might mine a 5x5x5 of uncompressed material.  Uses durability relative to what it's mining as well.  Mining uncompressed materials uses less, compressed materials more.
