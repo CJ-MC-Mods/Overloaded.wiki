@@ -4,7 +4,7 @@
 
 ## Blocks & Items
 **Blocks**
-* [Creative Generator](Creative_Generator)
+* [Creative Generator](Creative-Generator)
 
 **Items**
 
