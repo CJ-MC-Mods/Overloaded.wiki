@@ -9,6 +9,6 @@
 **Items**
 
 ## Ideas
-* [Feature Ideas](Feature_Ideas)
+* [Feature Ideas](Feature-Ideas)
 * [Si' Feature Ideas](Si'-Feature-ideas)
 * [Utility Blocks](Utility-Blocks)
