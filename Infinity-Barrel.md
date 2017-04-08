@@ -3,3 +3,5 @@ Stores 2^63-1 (9,223,372,036,854,775,807) Items. Unlike most Containers this one
 Right click to see item contents and amount;
 
 Currently will not report full inventory contents to Applied Energistics.
+
+![Infinity Barrel](https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Barrel.png)
