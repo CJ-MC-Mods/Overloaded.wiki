@@ -1,7 +1,7 @@
 There are three different types:
-* Barrel 
-* Tank
-* Capacitor
+* Barrel (Items)
+* Tank (Liquids)
+* Capacitor (Forge Energy / RF)
 
 Stores 2^63-1 (9,223,372,036,854,775,807) of its given type. Unlike most Containers this one does not tick so it has almost no performance cost.
 
