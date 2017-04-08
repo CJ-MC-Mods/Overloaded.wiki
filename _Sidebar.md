@@ -5,6 +5,7 @@
 ## Blocks & Items
 **Blocks**
 * [Creative Generator](Creative-Generator)
+* [Infinity Barrel](Infinity-Barrel)
 
 **Items**
 
