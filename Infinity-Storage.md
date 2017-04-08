@@ -1,7 +1,10 @@
-Stores 2^63-1 (9,223,372,036,854,775,807) Items. Unlike most Containers this one does not tick so it has almost no performance cost.
+There are three different types:
+* Barrel 
+* Tank
+* Capacitor
 
-Right click to see item contents and amount;
+Stores 2^63-1 (9,223,372,036,854,775,807) of its given type. Unlike most Containers this one does not tick so it has almost no performance cost.
 
-Currently will not report full inventory contents to Applied Energistics.
+Right clicking with an empty hand reports the contents to chat.
 
 ![Infinity Barrel](https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Barrel.png)
