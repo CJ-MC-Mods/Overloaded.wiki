@@ -1,0 +1,1 @@
+Only have our Tile Entities send updates to clients only when the client is looking at the block. Have the code for finding if they are looking at the block be done client side. Client must request for every time it wants an update so how about once a second or so.
