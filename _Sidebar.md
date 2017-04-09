@@ -1,6 +1,6 @@
 **Overview**
 * [Home](Home)
-* [Curse Page](https://mods.curse.com/mc-mods/minecraft/264601-ibhstd)
+* [Curse Page](https://mods.curse.com/mc-mods/minecraft/264601-Overloaded)
 
 ## Blocks & Items
 **Blocks**
