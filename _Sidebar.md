@@ -7,6 +7,7 @@
 * [Creative Generator](Creative-Generator)
 * [Infinity Storage](Infinity-Storage)
 * [Hyper Transfer](Hyper-Transfer)
+* [Energy Extractor](Energy-Extractor)
 
 **Items**
 
