@@ -3,7 +3,7 @@ The Multi Tool is designed as an end-game building tool. It is able to break blo
 ### Energy Costs
 (Can all be configured)
 * Break Block: 100 + 10 * \<Distance> + 1 * \<block hardness>
-* Place Block: 100 + 10 * <Distance>
+* Place Block: 100 + 10 * \<Distance>
 
 
 ![Multi Tool](https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/items/Multi_Tool.png)
