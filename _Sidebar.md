@@ -9,6 +9,7 @@
 * [Hyper Transfer](Hyper-Transfer)
 * [Energy Extractor](Energy-Extractor)
 * [Compressed Blocks](Compressed-Blocks)
+* [Infinite Water Source](Infinite-Water-Source)
 
 **Items**
 * [Multi Tool](Multi-Tool)
