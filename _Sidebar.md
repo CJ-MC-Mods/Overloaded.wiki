@@ -10,6 +10,7 @@
 * [Energy Extractor](Energy-Extractor)
 * [Compressed Blocks](Compressed-Blocks)
 * [Infinite Water Source](Infinite-Water-Source)
+* [Player Interface](Player-Interface)
 
 **Items**
 * [Multi Tool](Multi-Tool)
