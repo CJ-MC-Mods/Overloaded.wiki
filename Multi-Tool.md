@@ -2,7 +2,7 @@ The Multi Tool is designed as an end-game building tool. It is able to break blo
 
 ### Energy Costs
 (Can all be configured)
-* Break Block: 100 + 10 * \<Distance> + \<block hardness>
+* Break Block: 100 + 10 * \<Distance> + 1 * \<block hardness>
 * Place Block: 100 + 10 * <Distance>
 
 
