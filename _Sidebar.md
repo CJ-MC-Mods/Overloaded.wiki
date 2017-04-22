@@ -8,6 +8,7 @@
 * [Infinity Storage](Infinity-Storage)
 * [Hyper Transfer](Hyper-Transfer)
 * [Energy Extractor](Energy-Extractor)
+* [Compressed Blocks](Compressed-Blocks)
 
 **Items**
 * [Multi Tool](Multi-Tool)
