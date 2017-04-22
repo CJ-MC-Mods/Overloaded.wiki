@@ -1,0 +1,1 @@
+Block that connects to the person who placed it. Allows for pulling / pushing items to the player's inventory. It is also compatibly with any mods that add extra capabilities to a player.
