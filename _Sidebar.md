@@ -12,6 +12,7 @@
 
 **Items**
 * [Multi Tool](Multi-Tool)
+* [Linking Card](Linking-Card)
 
 ## Ideas
 * [Networking Ideas](Networking-Ideas)
