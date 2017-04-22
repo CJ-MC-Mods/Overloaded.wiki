@@ -1,0 +1,1 @@
+Used to link [Hyper Transfer Nodes](Hyper-Transfer). Click on a receiver to store the location to the card. Then click on a sender to bind the pair.
