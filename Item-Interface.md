@@ -1,0 +1,1 @@
+This block takes on any capabilities of the item that is inside of it. So if your item is chargeable this block will accept power that the item is capable of taking.
