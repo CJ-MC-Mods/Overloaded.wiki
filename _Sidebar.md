@@ -11,6 +11,7 @@
 * [Compressed Blocks](Compressed-Blocks)
 * [Infinite Water Source](Infinite-Water-Source)
 * [Player Interface](Player-Interface)
+* [Item Interface](Item-Interface)
 
 **Items**
 * [Multi Tool](Multi-Tool)
