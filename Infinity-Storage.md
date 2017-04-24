@@ -9,4 +9,6 @@ Right clicking with an empty hand reports the contents to chat.
 
 For the Capacitor when looking at it via Walia/The One Probe it reports its storage as a percent of capacity not its actual current storage.
 
-![Infinity Barrel](https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Barrel.png)
+<img src="https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Barrel.png" width="300"/>
+<img src="https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Tank.png" width="300"/>
+<img src="https://github.com/CJ-MC-Mods/Online-Resources/raw/master/IBHSTD/blocks/Infinity_Capacitor.png" width="300"/>
