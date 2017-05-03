@@ -3,6 +3,8 @@ This page will contain feature ideas
 We do want to avoid the "diamond expense syndrome" many mods use, and try to make things seem logical for the final craft.
 
 Decide hardness scaling, and do we need special tools to harvest high tier compression.
+**Currently Additive, Has tool that has instant break, able to do be done with normal tools just take forever**
+
 
 Creative Block crafting: Once you can produce this much, why kill the server with dozens of ticking blocks producing and storing it all? Provide blocks that can hold near infinite of a block or item that can communicate proper inv status with other mod networks.
 
