@@ -10,7 +10,7 @@ This ```Pure Matter``` will also probably be the fuel for the fusion reactor.
 ### Compressed Block Hardness
 Currently Additive. This means the higher levels basically require you to use something that has instant break capability (Like the Multi Tool)
 
-### Integration Into Other Mods\
+### Integration Into Other Mods
 * Most the following ideas would probbaly be better served with using our own system instead of adding recipes for other mod's stuff. 
 
 Creative Block crafting: Once you can produce this much, why kill the server with dozens of ticking blocks producing and storing it all? 
