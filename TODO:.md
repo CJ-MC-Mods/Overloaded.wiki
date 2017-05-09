@@ -1,1 +1,1 @@
-Punishment / Message for when you break an infinity container.
+Item Stack for Infinity Containers Tell what is inside them.
