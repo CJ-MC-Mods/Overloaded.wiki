@@ -1,12 +1,19 @@
-This page will contain feature ideas
+## This page will contain feature ideas
 
-We do want to avoid the "diamond expense syndrome" many mods use, and try to make things seem logical for the final craft.
+### Standards
+* We do want to avoid the "diamond expense syndrome" many mods use, and try to make things seem logical for the final craft.
 
-Decide hardness scaling, and do we need special tools to harvest high tier compression.
-**Currently Additive, Has tool that has instant break, able to do be done with normal tools just take forever**
+### Current Future Crafting Idea
+Use a liquid that is created based on the block's hardness. Currently going to call it ```Pure Matter```. It will be used along with other items in a type of infusion to craft the core components for items. Will also require a ton of energy (Some for the conversion to ```Pure Matter`` some for the infusion).
+This ```Pure Matter``` will also probably be the fuel for the fusion reactor.
 
+### Compressed Block Hardness
+Currently Additive. This means the higher levels basically require you to use something that has instant break capability (Like the Multi Tool)
 
-Creative Block crafting: Once you can produce this much, why kill the server with dozens of ticking blocks producing and storing it all? Provide blocks that can hold near infinite of a block or item that can communicate proper inv status with other mod networks.
+### Integration Into Other Mods\
+* Most the following ideas would probbaly be better served with using our own system instead of adding recipes for other mod's stuff. 
+
+Creative Block crafting: Once you can produce this much, why kill the server with dozens of ticking blocks producing and storing it all? 
 
 Note: Must maintain the balance of this logic. If providing creative liquids, must put a lock on the device so it cannot be set to other liquids. Likely will make our own block.
 
