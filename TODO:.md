@@ -1,3 +1,7 @@
+Change how Multi-Tool Breaks Blocks. Not grabbing nbt data correctly. Also bypasses protections.
+
+Change how Multi-Tool places blocks. Bypasses protections.
+
 Chisel and How Multi Tool Selects Blocks.
 
 Selection of Torches and Placement there of
