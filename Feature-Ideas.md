@@ -4,7 +4,7 @@
 * We do want to avoid the "diamond expense syndrome" many mods use, and try to make things seem logical for the final craft.
 
 ### Current Crafting Idea
-Use a liquid that is created based on the block's hardness. Currently going to call it ```Pure Matter```. It will be used along with other items in a type of infusion to craft the core components for items. Will also require a ton of energy (Some for the conversion to ```Pure Matter`` some for the infusion).
+Use a liquid that is created based on the block's hardness. Currently going to call it ```Pure Matter```. It will be used along with other items in a type of infusion to craft the core components for items. Will also require a ton of energy (Some for the conversion to ```Pure Matter``` some for the infusion).
 This ```Pure Matter``` will also probably be the fuel for the fusion reactor.
 
 ### Compressed Block Hardness
