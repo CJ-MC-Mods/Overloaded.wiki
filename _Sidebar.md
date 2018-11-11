@@ -18,6 +18,7 @@
 * [Linking Card](Linking-Card)
 
 ## Ideas
+* [Minecraft Inventory Bugs](Minecraft-Inventory-Mechanic-Bugs)
 * [Networking Ideas](Networking-Ideas)
 * [Feature Ideas](Feature-Ideas)
 * [Si' Feature Ideas](Si'-Feature-ideas)
